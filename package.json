@@ -1,0 +1,24 @@
+{
+  "name": "biterush-food-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend API for Dude Web Agency contact form.",
+  "main": "agency-server.js",
+  "scripts": {
+    "start": "node agency-server.js",
+    "dev": "node --watch server.js",
+    "agency:start": "node agency-server.js",
+    "agency:dev": "node --watch agency-server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.9.0",
+    "nodemailer": "^7.0.10",
+    "twilio": "^5.10.4"
+  }
+}
